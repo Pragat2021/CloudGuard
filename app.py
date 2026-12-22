@@ -78,7 +78,18 @@ def parse_logs(lines):
             "message": message,
         })
 
-    return pd.DataFrame(events)
+    return pd.DataFrame(
+    events,
+    columns=[
+        "timestamp",
+        "severity",
+        "source_ip",
+        "port",
+        "protocol",
+        "decision",
+        "message",
+    ],
+)
 
 
 def refresh_data():
