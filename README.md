@@ -129,3 +129,21 @@ This project demonstrates practical understanding of:
 ## 👨‍💻 Author
 
 Developed as a hands-on Cloud Security learning and portfolio project.
+
+
+
+
+## 🌐 Live Demo
+
+**Try CloudGuard here:** https://cloudguard-firewall.streamlit.app
+
+CloudGuard is deployed using Streamlit Community Cloud.
+
+You can:
+- Simulate network traffic.
+- Test firewall ALLOW/BLOCK decisions.
+- Manage firewall rules.
+- Monitor security events.
+- Filter and export security logs as CSV.
+
+**Note:** This is a firewall simulator. It does not filter real network packets.
